@@ -19,3 +19,9 @@ While PaaS boosts productivity, potential drawbacks include vendor lock-in, redu
 ### Common Examples
 
 Popular PaaS solutions include AWS Elastic Beanstalk, Microsoft Azure App Service, Google App Engine, Heroku, and Red Hat OpenShift.
+
+### References
+
+    Amazon Web Services (AWS).
+    Google Cloud.
+    IBM Cloud.
